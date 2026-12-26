@@ -13,7 +13,7 @@ from telegram.ext import (
     filters,
 )
 
-# Render से BOT_TOKEN लेना (या सीधे अपना टोकन डालें)
+# Render से BOT_TOKEN लेना (8880196675:AAEP5_xwuGu4TYbkS0FmK6zOLMJZ2UOcssg
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "आपका_BOT_TOKEN_यहाँ_डालें")
 
 # स्टेप्स के नाम
